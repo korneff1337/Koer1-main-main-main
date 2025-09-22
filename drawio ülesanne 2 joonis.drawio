@@ -1,0 +1,349 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.0.9 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="26.0.9">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="1292" dy="1191" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-0" target="zKOaDPw7xbaM1cFipUX7-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-0" value="Algus" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="280" y="210" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-2" target="zKOaDPw7xbaM1cFipUX7-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-2" value="Kuva kasutaja tekst küsimusega, &quot;kas su tuba on kolmnurga, ristküliku võo ringi kujuline?&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="255" y="320" width="190" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-4" target="zKOaDPw7xbaM1cFipUX7-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-4" value="Ootame kuni kasutaja susestab muutujasse &quot;kujund&quot;&lt;div&gt;&lt;b&gt;string&lt;/b&gt; vastuse&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="290" y="430" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-6" target="zKOaDPw7xbaM1cFipUX7-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-10" value="Ei" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-8">
+          <mxGeometry x="-0.1411" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-6" target="zKOaDPw7xbaM1cFipUX7-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-15" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-14">
+          <mxGeometry x="-0.25" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-6" value="Kas kasutaja on sisestanud midagi?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="277" y="530" width="146" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-12" target="zKOaDPw7xbaM1cFipUX7-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-18" value="Ei" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-17">
+          <mxGeometry x="-0.2" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-12" target="zKOaDPw7xbaM1cFipUX7-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-21" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-20">
+          <mxGeometry x="-0.1624" y="-1" relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-12" value="Kas sisestanud sõna on &quot;kolmnurk?&quot;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="288.5" y="650" width="123" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-79" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-16" target="zKOaDPw7xbaM1cFipUX7-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-107" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-79">
+          <mxGeometry x="-0.1624" y="-1" relative="1" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-86" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="350" y="2150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-108" value="Ei" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-86">
+          <mxGeometry x="0.1531" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-16" value="Kas sisestanud sõna on &quot;ristkülik?&quot;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="288.5" y="1440" width="123" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-19" target="zKOaDPw7xbaM1cFipUX7-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-19" value="Kuva kasutajal teksti &quot;palun sisesta oma toa esimene külg&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="460" y="660" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-22" value="Oota kuni kasutaja sisestab muutujasse &quot;a_külg&quot; &lt;b&gt;double&lt;/b&gt;-tüüpi andmed" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="630" y="660" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-24">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="690" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="853" y="630" />
+              <mxPoint x="610" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-24" value="Kas kasutaja on sisestanud A_külg andmed?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="790" y="650" width="125" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" source="zKOaDPw7xbaM1cFipUX7-45" target="zKOaDPw7xbaM1cFipUX7-46" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-45" value="Kuva kasutajal teksti &quot;palun sisesta oma toa teine külg&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="460" y="830" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-46" value="Oota kuni kasutaja sisestab muutujasse &quot;b_külg&quot; &lt;b&gt;double&lt;/b&gt;-tüüpi andmed" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="630" y="830" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-59" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-48">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="860" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="853" y="800" />
+              <mxPoint x="610" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-60" value="Ei" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-59">
+          <mxGeometry x="-0.1525" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-48" value="Kas kasutaja on sisestanud b_külg andmed?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="790" y="820" width="125" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.143;entryY=0.55;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-24" target="zKOaDPw7xbaM1cFipUX7-45">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="853" y="778" />
+              <mxPoint x="480" y="778" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-57" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-50">
+          <mxGeometry x="0.038" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" source="zKOaDPw7xbaM1cFipUX7-52" target="zKOaDPw7xbaM1cFipUX7-53" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-52" value="Kuva kasutajal teksti &quot;palun sisesta oma toa kolmas külg&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="460" y="1000" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-53" value="Oota kuni kasutaja sisestab muutujasse &quot;c_külg&quot; &lt;b&gt;double&lt;/b&gt;-tüüpi andmed" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="630" y="1000" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" source="zKOaDPw7xbaM1cFipUX7-55" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="1030" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="853" y="970" />
+              <mxPoint x="610" y="970" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-62" value="Ei" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-54">
+          <mxGeometry x="-0.2747" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-63" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-55" target="zKOaDPw7xbaM1cFipUX7-65">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="1150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-64" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-63">
+          <mxGeometry x="0.1335" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-55" value="Kas kasutaja on sisestanud c_külg andmed?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="790" y="990" width="125" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.143;entryY=0.55;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-48" target="zKOaDPw7xbaM1cFipUX7-52">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="853" y="948" />
+              <mxPoint x="467" y="948" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-61" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-56">
+          <mxGeometry x="-0.2371" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-116" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-65" target="zKOaDPw7xbaM1cFipUX7-112">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="1180" />
+              <mxPoint x="950" y="2400" />
+              <mxPoint x="350" y="2400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-65" value="Teostame arvutustehte ja arvutame kolmnurga pindala, kasutades valemit: &quot;(a_külg + b_külg + c_külg) / 2&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="537" y="1150" width="290" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-67" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" source="zKOaDPw7xbaM1cFipUX7-68" target="zKOaDPw7xbaM1cFipUX7-69" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-68" value="Kuva kasutajal teksti &quot;palun sisesta oma toa esimene külg&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="460" y="1450" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-69" value="Oota kuni kasutaja sisestab muutujasse &quot;a_külg&quot; &lt;b&gt;double&lt;/b&gt;-tüüpi andmed" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="630" y="1450" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-80" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-70">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="1480" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="853" y="1420" />
+              <mxPoint x="610" y="1420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-81" value="Ei" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-80">
+          <mxGeometry x="-0.1659" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-70" value="Kas kasutaja on sisestanud A_külg andmed?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="790" y="1440" width="125" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-71" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" source="zKOaDPw7xbaM1cFipUX7-72" target="zKOaDPw7xbaM1cFipUX7-73" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-72" value="Kuva kasutajal teksti &quot;palun sisesta oma toa teine külg&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="460" y="1620" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-73" value="Oota kuni kasutaja sisestab muutujasse &quot;b_külg&quot; &lt;b&gt;double&lt;/b&gt;-tüüpi andmed" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="630" y="1620" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-74" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" source="zKOaDPw7xbaM1cFipUX7-76" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="610" y="1650" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="853" y="1590" />
+              <mxPoint x="610" y="1590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-75" value="Ei" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-74">
+          <mxGeometry x="-0.1525" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-84" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-76">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="1810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-110" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-84">
+          <mxGeometry x="0.0547" y="-2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-76" value="Kas kasutaja on sisestanud b_külg andmed?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="790" y="1610" width="125" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-77" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.143;entryY=0.55;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" source="zKOaDPw7xbaM1cFipUX7-70" target="zKOaDPw7xbaM1cFipUX7-72" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="853" y="1568" />
+              <mxPoint x="480" y="1568" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-78" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-77">
+          <mxGeometry x="0.038" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-83" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.088;entryY=0.533;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-73" target="zKOaDPw7xbaM1cFipUX7-76">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-114" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-85" target="zKOaDPw7xbaM1cFipUX7-112">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="850" y="1820" as="sourcePoint" />
+            <mxPoint x="410" y="2400" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="950" y="1840" />
+              <mxPoint x="950" y="2400" />
+              <mxPoint x="350" y="2400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-85" value="Teostame arvutustehte ja arvutame ristküliku pindala, kasutades valemit: &quot;a_külg * b_külg&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="510" y="1810" width="290" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-87" target="zKOaDPw7xbaM1cFipUX7-89">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-87" value="Kas sisestanud sõna on &quot;ring?&quot;" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="290" y="2140" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-88" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" source="zKOaDPw7xbaM1cFipUX7-89" target="zKOaDPw7xbaM1cFipUX7-90" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-89" value="Kuva kasutajal teksti &quot;palun sisesta oma toa läbimõõt&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="452.5" y="2150" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-90" value="Oota kuni kasutaja sisestab muutujasse &quot;läbimõõt&quot; &lt;b&gt;double&lt;/b&gt;-tüüpi andmed" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="622.5" y="2150" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-91" target="zKOaDPw7xbaM1cFipUX7-102">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-109" value="JAH" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="zKOaDPw7xbaM1cFipUX7-103">
+          <mxGeometry x="0.0893" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-91" value="Kas kasutaja on sisestanud läbimõõt andmed?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="782.5" y="2140" width="125" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-115" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-102" target="zKOaDPw7xbaM1cFipUX7-112">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="694" y="2400" />
+              <mxPoint x="350" y="2400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-102" value="Teostame arvutustehte ja arvutame ringi pindala, kasutades valemit: &quot;Math.PI * Math.Pow(läbimõõt/2))&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="537.5" y="2310" width="312.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.14;entryY=0.533;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-90" target="zKOaDPw7xbaM1cFipUX7-91">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="zKOaDPw7xbaM1cFipUX7-112" target="zKOaDPw7xbaM1cFipUX7-117">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-112" value="Kuvame kasutajale tulemuse lausega &quot;Sinu toa pindala on {tulemus}&quot;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="235" y="2420" width="230" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="zKOaDPw7xbaM1cFipUX7-117" value="Lõpp" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="275" y="2530" width="150" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
